@@ -1,0 +1,265 @@
+.Welcome h1{
+
+    color: hsl(0, 0%, 100%);
+    padding-bottom: 0px;
+
+    font-family: 'Cantarell', sans-serif;
+}
+
+
+
+.body1 {
+
+    background-color:#2F4F4F;
+}
+
+.Welcome h3{
+
+ color: hsl(0, 0%, 11%);
+ position: relative;
+ bottom: 10px;
+ padding-top: -200px;
+
+  font-family: 'Cantarell', sans-serif;
+
+}
+
+.links .j1{
+    background-color: #36454F;
+     color: hsl(0, 0%, 100%);
+     width: 100%; 
+     padding-left: 50px;
+     position: relative;
+     left: -50px;
+     border-radius: 10px;
+     border: 3px dotted hsl(0, 0%, 100%);
+     height: 75px;
+     bottom: 10px;
+}
+
+.links .j1 h3{
+
+    position: relative;
+    top: 10px;
+}
+
+.links .j1 .youtube{
+
+    position: relative;
+    left: 120px;
+    bottom: 29px;
+    background-color: #FF0033;
+    color: #D3D3D3;
+    width: 200px;
+    text-decoration: none;
+}
+
+.links .j1 .twitter{
+
+    position: relative;
+    left: 200px;
+    bottom: 29px;
+    background-color: #1DA1F2;
+    color: #D3D3D3;
+    width: 100px;
+    text-decoration: none;
+}
+
+.links .j1 .h41{
+
+     position: relative;
+    left: 390px;
+    bottom: 68px;
+    background-color: #5865F2;
+    width: 130px;
+    color: #D3D3D3;
+    text-decoration: none;
+}
+
+.links .j1 .discord{
+
+    position: relative;
+    bottom: 125px;
+    left: 335px;
+}
+
+.links .j1 .youtubelogo{
+
+    position: relative;
+    bottom: 138px;
+    left: 20px;
+}
+
+.links .j1 .twitterlogo{
+
+    position: relative;
+    bottom: 138px;
+    left: 130px;
+}
+
+.j2 .projects{
+
+    color:hsl(0, 0%, 100%);
+    position: relative;
+}
+
+.j2 .websites1{
+
+    color: #A9A9A9;
+    position: relative;
+    bottom: 10px;
+}
+
+.j2 .ccs{
+
+    color: #6495ED;
+    position: relative;
+    bottom: 15px;
+}
+
+ .topbar1 .home{
+
+    color:hsl(0, 0%, 100%);
+    position: relative;
+    left: 700px;
+     bottom: -20px; 
+     text-decoration: none;
+       width: 300px;
+    height: 100px; 
+    font-family: 'Cantarell', sans-serif;
+    font-size: 25px;
+
+}
+
+ .topbar1 .blog{
+
+    color:hsl(0, 0%, 100%);
+    position: relative;
+    left: 850px; 
+    bottom: -20px;
+    text-decoration: none;
+      width: 300px;
+    height: 100px; 
+    font-size: 25px;
+    font-family: 'Cantarell', sans-serif;
+}
+
+.topbar1{
+
+     background-color: #36454F;
+     width: 100%;
+     height: 75px;
+     border: 1px solid hsl(0, 0%, 100%);
+
+}
+
+.links .j1 .learning{
+
+    position: relative;
+    bottom: 183px;
+    left: 645px;
+    background-color: #008B8B;
+    width: 140px;
+}
+
+.links .j1 .cat{
+
+    position: relative;
+    bottom: 237px;
+    left: 560px;
+}
+/* -------------------------------------------------------------- */
+/*  Hovers for links down below on the menu bar */
+
+.topbar1 .home:hover{
+
+    background-color: #708090;
+}
+
+.topbar1 .blog:hover{
+
+    background-color: #708090;
+}
+
+
+/* ----------------------------------------------------------------- */
+/* Hover for links down below in the link bar */ 
+
+.links .j1 h4:hover{
+
+background-color: #4752C4;
+}
+
+.links .j1 .youtube:hover{
+
+background-color: #CC0000;
+}
+
+.links .j1 .twitter:hover{
+
+background-color: #1681C2;
+}
+
+.links .j1 .learning:hover{
+
+    background-color: #4682B4;
+}
+
+/* ---------------------------------------------------------------------- */
+
+.footer1 h3{
+
+    color: aliceblue;
+    left: 100px;
+    text-align: center;
+
+
+}
+
+.footer1{
+
+     background-color: #36454F;
+      border: 1px solid hsl(0, 0%, 100%);
+      position: relative;
+      bottom: -375px;
+}
+/* ------------------------------------------------------------------------ */
+/* BLOG */
+
+.body2{
+
+    background-color:#2F4F4F;
+}
+
+.blog2{
+
+    color: hsl(0, 0%, 100%);
+    padding-bottom: 0px;
+
+    font-family: 'Cantarell', sans-serif;
+
+}
+
+.blog33 h3{
+
+     color: hsl(0, 0%, 100%);
+     font-family: 'Cantarell', sans-serif;
+     text-align: center;
+     position: relative;
+     bottom: -125px;
+     
+}
+
+.footer12{
+
+        background-color: #36454F;
+      border: 1px solid hsl(0, 0%, 100%);
+      position: relative;
+      bottom: -485px;
+}
+
+.footer12 h3{
+
+      color: hsl(0, 0%, 100%);
+      text-align: center;
+}
